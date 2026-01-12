@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0px;
+    margin: 0px;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: black;
+    color: white;
+
+    /* Optional smooth scroll */
+    scroll-behavior: smooth;
+}
+
+/* Scrollbar track */
+body::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Scrollbar thumb (the draggable part) */
+body::-webkit-scrollbar-thumb {
+    background: #444; /* dark gray */
+    border-radius: 6px;
+    border: 2px solid black; /* space between thumb and track */
+}
+
+/* Scrollbar track background */
+body::-webkit-scrollbar-track {
+    background: #222;
+}
+
+/* Scrollbar corner (for horizontal + vertical overlap) */
+body::-webkit-scrollbar-corner {
+    background: #111;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+}
+.container .for_logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.container .for_logo img{
+    width: 70px;
+}
+@media only screen and (max-width: 600px){
+    .container .for_logo img{
+    width: 30%;
+    }
+    .admin {
+    position: absolute;
+    }
+}
+.container .for_bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+    width: 100vw;
+    height: 100vh;
+    opacity: 25%;
+}
+.container .for_bg img{
+    width: 100vw;
+    height: 100vh;
+}
+.admin {
+    display: flex;
+    justify-content: center;
+    align-items: last baseline;
+    flex-direction: column;
+    width: 97vw;
+}
+.admin .icon span{ 
+    color: white;
+    font-size: 40px;
+}
+@media only screen and (max-width: 600px){
+    .admin .icon span{
+        font-size: 25px ;
+        display: none;
+    }
+    .admin .text{
+        display: none;
+    }
+}
+.admin .text{
+    color: white;
+    text-decoration: none;
+}
+.for_admin_email{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 65vh;
+}
+.for_admin_email form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+}
+.for_admin_email form .form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid orange;
+    width: fit-content;
+    padding:30px;
+    border-radius: 25px;
+}
+.for_admin_email form .form .line{
+    width: 300px;
+    border-top: 1px solid gray;
+    margin: 10px 0px 10px 0px;
+}
+.for_admin_email form a{
+    width: 300px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 100px;
+}
+.for_admin_email form input{
+    width: 300px;
+    text-align: center;
+    height: 40px;
+    border-radius: 100px;
+    border: none;
+}
+.for_admin_email form .code{
+    background-color: orange;
+    margin-top: 20px;
+    cursor: pointer;
+    width: 300px;
+    height: 40px;
+    border: none;
+    border-radius: 100px;
+}
+.verify-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 70vh;
+    gap: 30px;
+}   
+.verify-box form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid orange;
+    padding: 20px 30px 20px 30px;
+    border-radius: 20px; 
+    gap: 20px;
+}
+.verify-box form input {
+    width: 250px;
+    height: 40px;
+    text-align: center;
+    border-radius: 100px;
+    border: none;
+}
+.verify-box form .verify{
+    background-color: orange;
+}
+.verify-box form .line{
+    width: 250px;
+    border-top: 1px solid gray;
+}
+.verify-box form a{
+    width: 250px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 100px;
+}
+.admin_login_form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 60vh;
+}
+.admin_login_form form{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.admin_login_form form h2{
+    text-align: center;
+}
+.admin_login_form form .form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid orange;
+    padding: 20px 30px 20px 30px;
+    border-radius: 20px;
+}
+.admin_login_form form .form .the_password{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+.admin_login_form form .form input , select{
+    width: 250px;
+    height: 35px;
+    border: none;
+    border-radius: 100px;
+    text-align: center;
+}
+.admin_login_form form .form .the_password span{
+    position: absolute;
+    color: orange;
+    margin-left: 215px;
+    cursor: pointer;
+}
+.admin_login_form form .form .admin_login{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* ADD user CSS */
+
+
+/* Form Container */
+.add_user_modal {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Form Heading */
+.add_user_modal h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #333;
+    text-decoration: underline;
+}
+
+/* Labels */
+.add_user_modal label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Inputs and Selects */
+.add_user_modal input[type="text"],
+.add_user_modal input[type="number"],
+.add_user_modal input[type="email"],
+.add_user_modal input[type="password"],
+.add_user_modal select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.add_user_modal input:focus,
+.add_user_modal select:focus {
+    border-color: #007bff;
+    background-color: #fff; 
+}
+
+/* Button Area */
+.for_buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    gap: 10px;
+}
+
+.add_btn {
+    flex: 1;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #007bff;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add_btn:hover {
+    background-color: #0056b3;
+}
+
+.for_buttons a {
+    flex: 1;
+    text-align: center;
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #6c757d;
+    color: white;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.for_buttons a:hover {
+    background-color: #5a6268;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .add_user_modal {
+        padding: 30px 20px;
+    }
+
+    .for_buttons {
+        flex-direction: column;
+    }
+}
+
+/* User side */
+
+.form .options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.form .options a{
+    color: white;
+    text-decoration: none;
+}
+

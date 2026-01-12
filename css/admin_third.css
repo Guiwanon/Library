@@ -1,0 +1,82 @@
+.book-actions {
+    margin-top: 25px;
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+    margin-left: auto; /* Pushes the div to the right */
+}
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    background-color: transparent;
+}
+.material-symbols-outlined {
+    font-size: 23px;
+}
+
+/* Ensure the entire modal covers the screen and supports scroll */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    overflow: auto; /* <-- Enables scroll if content is long */
+    color: black;
+}
+
+/* Limit modal content width and allow vertical scroll inside */
+.modal-content {
+    background: white;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    max-height: 90vh; /* Limits height on small screens */
+    overflow-y: auto; /* Enables scrolling inside modal */
+}
+
+/* Close button styling */
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+}
+
+/* Input and button styles inside modal */
+.modal-content input,
+.modal-content select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.save-btn {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+

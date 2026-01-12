@@ -1,0 +1,690 @@
+.for_table table{
+    border-collapse: collapse;
+}
+.for_table table th{
+    border: none;
+}
+.for_table table td{
+    text-align: center;
+}
+
+/* books */
+
+
+.book_buttom .book_add{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+    position: absolute;
+    right: 0;
+    margin-top: 20px;
+    margin-right: 50px;
+}
+.book_buttom .book_add form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 1px;
+}
+.book_buttom .book_add form input{
+    width: 550px;
+    padding-left: 10px;
+    height: 30px;
+    border: none;
+    border-radius: 50px;    
+}
+.book_buttom .book_add form button{
+    border: none;
+    background-color: transparent;
+    color: white;
+} 
+.book_buttom .book_add form button span{
+    font-size: 35px;
+}
+.book_buttom .book_add a{
+    color: white;
+}
+.book_buttom .book_add a span{
+    font-size: 35px;
+}
+
+
+/* cards */
+
+.content .cards {
+    margin-top: 65px;
+    max-height: 75vh;
+    overflow-y: scroll;
+    scrollbar-width: none;       /* Firefox */
+    -ms-overflow-style: none;    /* IE 10+ */
+    padding-right: 0;
+}
+
+.content .cards::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}  
+
+.book_cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    padding: 10px;
+}
+
+.book_card {
+    background-color: rgb(0, 0, 0);
+    opacity: 90%;
+    color: white;
+    border: 1px solid #444;
+    padding: 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease-in-out;
+    font-size: 11px;
+    cursor: pointer;
+    width: 180px;
+    height: fit-content;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.book_cards a{
+    text-decoration: none;
+}
+
+.book_card:hover {
+    transform: scale(1.02);
+}
+.book_card h3{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.status.available {
+    color: #4caf50;
+    font-weight: bold;
+    font-size: 14px;
+}
+.status.unavailable {
+    color: rgb(233, 57, 57);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.book_cards .book_card .book_cover {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+
+
+/* User Preview */
+
+
+.user_information{
+    display: flex;
+    justify-content: center;
+    align-items: first baseline;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.user_image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+.user_information p{
+    font-size: 14px;
+}
+.user_information span{
+    font-size: 18px;
+    margin-left: 10px;
+}
+.print_section{
+    display: flex;
+    justify-content: first baseline;
+    align-items: first baseline;
+    flex-direction: column;
+    width: 100%;
+}
+
+.preview_btn{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 100px;
+}
+.preview_btn ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    list-style: none;
+    gap: 15px;
+    color: black;
+}
+.preview_btn ul li a span{
+    font-size: 28px;
+}
+
+
+
+.book-horizontal-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.book-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.book-entry.overdue {
+    background-color: #ffe6e6;
+    border-color: #ff9999;
+}
+
+.book-image {
+    width: 60px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.book-details {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #333;
+}
+.return-button {
+    margin-top: 10px;
+    padding: 5px 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.return-button:hover {
+    background-color: #2980b9;
+}
+
+
+
+
+/* Edit modal */
+
+  /* Modal Overlay */
+    #editUserModal {
+        display: none;
+        position: fixed;
+        top: 0; left: 0;
+        width: 100vw; height: 100vh;
+        background: rgba(0, 0, 0, 0.6);
+        z-index: 999;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Modal Box */
+    .edit-modal-content {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 10px;
+        width: 90%;
+        max-width: 600px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        position: relative;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .edit-modal-content h2 {
+        margin-top: 0;
+        font-size: 24px;
+        color: #333;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .edit-modal-content label {
+        font-weight: bold;
+        margin-bottom: 5px;
+        display: block;
+        color: #444;
+    }
+
+    .edit-modal-content input,
+    .edit-modal-content select {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    .edit-modal-content .button-group {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .edit-modal-content button {
+        padding: 10px 16px;
+        border: none;
+        border-radius: 5px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .edit-modal-content button[type="submit"] {
+        background-color: #007bff;
+        color: white;
+    }
+
+    .edit-modal-content button[type="button"] {
+        background-color: #6c757d;
+        color: white;
+    }
+
+    #editUserModal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.edit-modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+/* Responsive scrollable modal */
+#editUserModal .edit-modal-content {
+    max-height: 90vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+
+
+
+
+
+    /* Select book page */
+
+     .book-grid {
+            width: 100vw;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center; /* Centers the cards horizontally */
+            padding: 20px;
+        }
+        .book-card {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 220px; /* fixed width for row alignment */
+            color: white;
+        }
+
+        .book-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            margin-bottom: 10px;
+            border-radius: 10px;
+        }
+        .book-title {
+            font-weight: bold;
+            margin-bottom: 0px;
+            text-align: center;
+            font-size: 20px;
+        }
+        .author{
+            margin: 5px 0px 15px 0px;
+            font-size: 15px;
+        }
+        .quantity-input {
+            width: 60px;
+            padding: 5px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .checkbox-wrapper {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: transparent;
+            border-radius: 4px;
+            padding: 2px;
+        }
+        .checkbox-wrapper input[type="checkbox"] {
+            transform: scale(1.7);
+            cursor: pointer;
+        }
+        .borrow_search {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0px;
+            padding: 0;
+            margin: 0;
+            width: 100vw;
+        }
+        .borrow_search input {
+            width: 60%;
+            padding: 10px 15px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        .borrow_search button {
+            padding: 0px;
+            background-color: transparent;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .borrow_search button span{
+        font-size: 40px;
+        }
+
+        .action-button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .action-button:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+
+        .action-button.danger {
+            background-color: #b00020;
+        }
+
+        .action-button.danger:hover {
+            background-color: #7a0015;
+        }
+
+ #sendEmailForm {
+        background: #f9f9f9;
+        border-radius: 16px;
+        padding: 20px;
+        max-width: 500px;
+        margin-top: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    #sendEmailForm textarea {
+        resize: vertical;
+        min-height: 120px;
+        width: 350px;
+        padding: 10px 15px;
+        border-radius: 12px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+        line-height: 1.5;
+        outline: none;
+        transition: border-color 0.3s;  
+    }
+
+    #sendEmailForm textarea:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+    }
+
+    #sendEmailForm button {
+        padding: 12px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    #sendEmailForm button:hover {
+        background-color: #0056b3;
+    }   
+
+
+    /* bookss */
+
+    .book-preview-container {
+        background: #f5f5f5;
+        padding: 20px;
+        border-radius: 10px;
+        width: 45%;
+        max-width: 900px;
+        margin: 30px auto;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .book-preview-container img {
+        max-width: 200px;
+        border-radius: 20px;
+        margin-right: 20px;
+    }
+    .book-info-group {
+        display: flex;
+        align-items: flex-start;
+    }
+    .book-details {
+        flex: 1;
+    }
+    .book-details p {
+        margin: 6px 0;
+    }
+    .back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        padding: 8px 14px;
+        background-color: #f0f0f0;
+        color: #333;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: background-color 0.2s ease;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        margin-right: 10px;
+        }
+
+    .back-btn:hover {
+        background-color: #e0e0e0;
+        color: #000;
+    }
+
+    .book-preview-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.book-info-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+    position: relative;
+}
+
+.book-info-group img {
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.book-details {
+    flex: 1;
+    min-width: 300px;
+}
+
+.book-details h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+    color: #2c3e50;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 8px;
+}
+
+.book-details p {
+    margin: 6px 0;
+    font-size: 15px;
+    color: #333;
+}
+
+.book-details strong {
+    color: #1a1a1a;
+}
+
+.back-btn {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    text-decoration: none;
+    background-color: #f1f1f1;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 500;
+    color: #444;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: #e1e1e1;
+    color: #000;
+}
+
+.back-btn span {
+    margin-right: 6px;
+    font-size: 20px;
+}
+@media (max-width: 768px) {
+    .book-info-group {
+        flex-direction: column;
+    }
+
+    .book-details {
+        text-align: center;
+    }
+
+    .back-btn {
+        top: 10px;
+        left: 10px;
+        position: static;
+        margin-bottom: 20px;
+    }
+}
+
+.book_card {
+    position: relative;
+}
+
+.card-actions {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    gap: 5px;
+}
+
+.card-actions button {
+    padding: 3px 8px;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.card-actions .mark-lost {
+    background-color: #dc3545; /* Bootstrap red */
+    color: white;
+}
+
+.card-actions .mark-damaged {
+    background-color: #ffc107; /* Bootstrap yellow */
+    color: black;
+}
+.book_card form.found-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.book_card form.found-button button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+
+
+
